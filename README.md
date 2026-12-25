@@ -1,16 +1,27 @@
-## Hi there 👋
+# Mono Multipotencial
 
-<!--
-**monomultipotencial/monomultipotencial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informático en la tierra de las Fallas. Construyendo herramientas, experimentos con IA y sistemas de agentes en público.
 
-Here are some ideas to get you started:
+> *AI and CPS as a philosophy. Undiagnosed But Something Ain't Right.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm building / En qué ando metido
+
+- **AI & Agent Orchestration** — flujos, herramientas y automatizaciones prácticas con agentes de IA.
+- **Experiments & Tools** — pequeños proyectos open source que iré subiendo aquí conforme tomen forma.
+- **Markets & Tech** — cruzando software, datos e inversión.
+
+### Where to find me
+
+- **X (Twitter):** [@monomulti_](https://x.com/monomulti_) — donde comparto avances, ideas y lo que voy construyendo.
+
+
+
+
+
+
+
+
+
+
